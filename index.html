@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TenChat Premium+</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav-wrapper">
+      <div class="container">
+        <div class="nav-inner">
+
+          <!-- ЛЕВАЯ ЧАСТЬ: лого + навигация -->
+          <div class="nav-left">
+
+            <!-- Логотип -->
+            <a href="/" class="logo-link">
+              <div class="logo-desktop">
+                <img src="img/logo.svg"        alt="TenChat" class="logo-img-desktop">
+                <img src="img/logo-tablet.png" alt="TenChat" class="logo-img-tablet">
+              </div>
+              <div class="logo-mobile">
+                <img src="img/logo-icon.png" alt="TenChat">
+              </div>
+            </a>
+
+            <!-- Навигационные ссылки (скрыты на < 1024px) -->
+            <nav class="nav-links">
+              <a href="/prices" class="nav-link">Цены</a>
+              <a href="/services" class="nav-link">Услуги</a>
+              <a href="/blog" class="nav-link">Блог</a>
+              <a href="/about" class="nav-link">О Компании</a>
+              <a href="/contacts" class="nav-link">Контакты</a>
+            </nav>
+
+          </div>
+
+          <!-- ПРАВАЯ ЧАСТЬ: кнопки -->
+          <div class="nav-actions">
+
+            <!-- Telegram -->
+            <a href="https://t.me/" class="messenger-link" aria-label="Написать в Telegram"
+               target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+                <defs>
+                  <linearGradient id="tg-grad" x1="50%" x2="50%" y1="0%" y2="100%">
+                    <stop offset="0%" stop-color="#2AABEE"/>
+                    <stop offset="100%" stop-color="#229ED9"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="18" cy="18" r="18" fill="url(#tg-grad)"/>
+                <path fill="#fff" fill-rule="nonzero"
+                  d="M8.15 17.91c5.26-2.3 8.77-3.8 10.53-4.52 5.01-2.09 6.05-2.44 6.73-2.45
+                     .15 0 .48.03.7.2.18.15.23.35.26.5.02.15.05.47.02.72-.29 3.1-1.55 10.64
+                     -2.19 14.11-.27 1.47-.8 1.97-1.31 2.01-1.11.1-1.96-.73-3.04-1.44
+                     -1.69-1.11-2.65-1.8-4.3-2.88-1.9-1.25-.67-1.94.41-3.06.28-.29 5.22-4.79
+                     5.31-5.2.01-.05.01-.25-.09-.36-.1-.11-.27-.07-.38-.04-.16.04-2.76 1.75
+                     -7.79 5.15-.74.5-1.41.74-2.01.73-.66-.01-1.94-.37-2.88-.68-1.16-.38
+                     -2.09-.58-2-.58z"/>
+              </svg>
+            </a>
+
+            <!-- WhatsApp -->
+            <a href="https://wa.me/" class="messenger-link" aria-label="Написать в WhatsApp"
+               target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+                <circle cx="18" cy="18" r="18" fill="#25D366"/>
+                <path fill="#fff"
+                  d="M18 8.5c-5.25 0-9.5 4.25-9.5 9.5 0 1.67.43 3.24 1.19 4.6L8.5 27.5l5.08-1.17
+                     A9.45 9.45 0 0 0 18 27.5c5.25 0 9.5-4.25 9.5-9.5S23.25 8.5 18 8.5zm4.6 13.27
+                     c-.2.55-1.13 1.06-1.56 1.12-.4.06-.9.08-1.45-.09-.33-.1-.76-.24-1.31-.47
+                     -2.3-.99-3.8-3.31-3.92-3.46-.12-.16-.97-1.3-.97-2.47 0-1.18.62-1.75.84-1.99
+                     .22-.24.47-.3.63-.3.16 0 .32 0 .46.01.15.01.35-.06.55.42.2.48.69 1.69.75 1.81
+                     .06.12.1.26.02.42-.08.16-.12.26-.24.4-.12.14-.25.32-.36.43-.12.12-.24.25-.1.49
+                     .14.24.61 1.01 1.31 1.64.9.8 1.66 1.05 1.9 1.17.24.12.38.1.52-.06.14-.16.6-.7
+                     .76-.94.16-.24.32-.2.54-.12.22.08 1.4.66 1.64.78.24.12.4.18.46.28.06.1.06.56
+                     -.14 1.11z"/>
+              </svg>
+            </a>
+
+            <!-- Max -->
+            <a href="https://max.ru/" class="messenger-link" aria-label="Написать в Max"
+               target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+                <defs>
+                  <linearGradient id="max-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#5AC8FA"/>
+                    <stop offset="100%" stop-color="#7B2FBE"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="18" cy="18" r="18" fill="url(#max-grad)"/>
+                <path fill="#fff"
+                  d="M18 10c-4.97 0-9 3.58-9 8 0 2.28.99 4.35 2.6 5.86L11 28l4.25-2.08
+                     A9.7 9.7 0 0 0 18 26c4.97 0 9-3.58 9-8s-4.03-8-9-8z"/>
+                <path fill="#fff" opacity=".85"
+                  d="M14.5 17.5h2l1.5-2 1.5 2h2l-2.5 2.8 1 3.2-2-1.4-2 1.4 1-3.2z"/>
+              </svg>
+            </a>
+
+            <!-- Контакты -->
+            <div class="nav-contacts">
+              <a href="tel:+74954804848" class="nav-contacts__phone">+7(495) 480-48-48</a>
+              <a href="mailto:order@perevozki-veshey.ru" class="nav-contacts__email">order@perevozki-veshey.ru</a>
+            </div>
+
+            <!-- Бургер (виден только на мобильных) -->
+            <button type="button" class="burger-toggle" aria-label="Открыть меню">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero__grid">
+
+          <!-- ЛЕВАЯ КОЛОНКА: заголовок, подзаголовок, статистика -->
+          <div class="hero__content">
+            <h1 class="hero__title">Перевозка личных вещей из Германии в Россию</h1>
+            <p class="hero__subtitle">Мы были официальным перевозчиком Королевы Британии.
+              Door-to-door под ключ. Упаковка, таможня, доставка.
+              20 лет опыта международных переездов.</p>
+
+            <!-- Desktop Stats 2×2 -->
+            <div class="hero__stats hero__stats--desktop">
+              <div class="hero__stat-block">
+                <span class="hero__stat-number">5.0</span>
+                <div class="hero__stat-info">
+                  <div class="hero__stars">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  </div>
+                  <span>Рейтинг на Google.Maps</span>
+                </div>
+              </div>
+              <div class="hero__stat-block">
+                <span class="hero__stat-number">20</span>
+                <div class="hero__stat-info">
+                  <span>лет в международных переездах<br>и таможенном оформлении</span>
+                </div>
+              </div>
+              <div class="hero__stat-block">
+                <img src="img/iam-logo.png" alt="IAM" class="hero__stat-logo">
+                <div class="hero__stat-info">
+                  <span>Intrelo — член Международной<br>Ассоциации Перевозчиков</span>
+                </div>
+              </div>
+              <div class="hero__stat-block">
+                <span class="hero__stat-number">1587</span>
+                <div class="hero__stat-info">
+                  <span>успешных переездов<br>выполнено в 2025 году</span>
+                </div>
+              </div>
+            </div>
+
+            <button class="hero__cta">
+              <span>Рассчитать объём и стоимость</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </button>
+          </div>
+
+          <!-- ПРАВАЯ КОЛОНКА: галерея -->
+          <div class="hero__gallery">
+            <div class="hero__slides">
+              <div class="hero__slide hero__slide--active">
+                <img src="https://picsum.photos/seed/moving1/800/600" alt="Перевозка вещей">
+              </div>
+              <div class="hero__slide">
+                <img src="https://picsum.photos/seed/moving2/800/600" alt="Упаковка вещей">
+              </div>
+              <div class="hero__slide">
+                <img src="https://picsum.photos/seed/moving3/800/600" alt="Таможенное оформление">
+              </div>
+              <div class="hero__slide">
+                <img src="https://picsum.photos/seed/moving4/800/600" alt="Международные переезды">
+              </div>
+            </div>
+            <!-- Навигация точки -->
+            <div class="hero__dots">
+              <button class="hero__dot hero__dot--active" data-slide="0" aria-label="Слайд 1"></button>
+              <button class="hero__dot" data-slide="1" aria-label="Слайд 2"></button>
+              <button class="hero__dot" data-slide="2" aria-label="Слайд 3"></button>
+              <button class="hero__dot" data-slide="3" aria-label="Слайд 4"></button>
+            </div>
+            <!-- Стрелки -->
+            <button class="hero__arrow hero__arrow--prev" aria-label="Предыдущий слайд">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <button class="hero__arrow hero__arrow--next" aria-label="Следующий слайд">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
