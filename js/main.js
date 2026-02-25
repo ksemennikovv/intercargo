@@ -1,3 +1,30 @@
+// 4. Плавающий виджет связи
+function initContactWidget() {
+  const widget    = document.getElementById('contact-widget');
+  const toggleBtn = document.getElementById('contact-widget-toggle');
+  const links     = widget?.querySelectorAll('.contact-widget__link');
+
+  if (!widget || !toggleBtn) return;
+
+  toggleBtn.addEventListener('click', function () {
+    widget.classList.toggle('active');
+  });
+
+  links?.forEach(link => {
+    link.addEventListener('click', function () {
+      setTimeout(() => widget.classList.remove('active'), 100);
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (!widget.contains(e.target)) {
+      widget.classList.remove('active');
+    }
+  });
+}
+
+initContactWidget();
+
 // 1. Скрытие header при скролле вниз, показ при скролле вверх
 let lastScrollY = 0;
 const header = document.querySelector('header');
