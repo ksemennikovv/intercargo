@@ -1,0 +1,50 @@
+[{
+  "region": "rus",
+  "_comment": "Параметры для SSG-генерации страниц. Маршрут: Германия → Россия.",
+  "_template": "template.html",
+  "_output": "index.html",
+
+  "lang": "ru",
+  
+  "company_name": "Intrelo",
+
+  "nav_prices_url": "/prices",
+  "nav_prices_text": "Цены",
+  "nav_services_url": "/services",
+  "nav_services_text": "Услуги",
+  "nav_blog_url": "/blog",
+  "nav_blog_text": "Блог",
+  "nav_about_url": "/about",
+  "nav_about_text": "О Компании",
+  "nav_contacts_url": "/contacts",
+  "nav_contacts_text": "Контакты",
+
+  "stat_rating": "5.0",
+  "stat_rating_label": "Рейтинг на Google.Maps",
+  "stat_years": "20",
+  "stat_years_label": "лет в международных переездах\nи таможенном оформлении",
+  "stat_iam_label": "Intrelo — член Международной\nАссоциации Перевозчиков",
+  "stat_moves_count": "1587",
+  "stat_moves_label": "успешных переездов\nвыполнено в 2025 году",
+
+  "cta_text": "Рассчитать объём и стоимость",
+
+  "phone_raw": "+74954804848",
+  "phone_display": "+7(495) 480-48-48",
+  "email": "order@perevozki-veshey.ru",
+
+  "telegram_url": "https://t.me/intrelo",
+  "whatsapp_header_url": "https://wa.me/",
+  "whatsapp_url": "https://wa.me/74954804848",
+  "max_url": "https://max.ru/",
+
+  "slide1_img": "https://picsum.photos/seed/moving1/800/600",
+  "slide1_alt": "Перевозка вещей",
+  "slide2_img": "https://picsum.photos/seed/moving2/800/600",
+  "slide2_alt": "Упаковка вещей",
+  "slide3_img": "https://picsum.photos/seed/moving3/800/600",
+  "slide3_alt": "Таможенное оформление",
+  "slide4_img": "https://picsum.photos/seed/moving4/800/600",
+  "slide4_alt": "Международные переезды"
+}
+]

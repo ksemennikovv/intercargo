@@ -1,0 +1,58 @@
+{
+  "region": "rus",
+  "lang": "ru",
+
+  "company_name": "Intrelo",
+
+  "nav_prices_url":    "/prices",
+  "nav_prices_text":   "Цены",
+  "nav_services_url":  "/services",
+  "nav_services_text": "Услуги",
+  "nav_blog_url":      "/blog",
+  "nav_blog_text":     "Блог",
+  "nav_about_url":     "/about",
+  "nav_about_text":    "О Компании",
+  "nav_contacts_url":  "/contacts",
+  "nav_contacts_text": "Контакты",
+
+  "telegram_url":       "https://t.me/intrelo",
+  "whatsapp_header_url":"https://wa.me/",
+  "whatsapp_url":       "https://wa.me/74954804848",
+  "max_url":            "https://max.ru/",
+
+  "phone_raw":     "+74954804848",
+  "phone_display": "+7(495) 480-48-48",
+  "email":         "order@perevozki-veshey.ru",
+
+  "stat_rating":       "5.0",
+  "stat_rating_label": "Рейтинг на Google.Maps",
+  "stat_years":        "20",
+  "stat_years_label":  "лет в международных переездах<br>и таможенном оформлении",
+  "stat_iam_label":    "Intrelo — член Международной<br>Ассоциации Перевозчиков",
+  "stat_moves_count":  "1587",
+  "stat_moves_label":  "успешных переездов<br>выполнено в 2025 году",
+
+  "cta_text": "Рассчитать объём и стоимость",
+
+  "aria_telegram":       "Написать в Telegram",
+  "aria_whatsapp":       "Написать в WhatsApp",
+  "aria_max":            "Написать в Max",
+  "aria_burger":         "Открыть меню",
+  "aria_slide1":         "Слайд 1",
+  "aria_slide2":         "Слайд 2",
+  "aria_slide3":         "Слайд 3",
+  "aria_slide4":         "Слайд 4",
+  "aria_slide_prev":     "Предыдущий слайд",
+  "aria_slide_next":     "Следующий слайд",
+  "widget_call_text":    "Позвонить",
+  "aria_contact_toggle": "Связаться",
+
+  "slide1_img": "https://picsum.photos/seed/moving1/800/600",
+  "slide1_alt": "Перевозка вещей",
+  "slide2_img": "https://picsum.photos/seed/moving2/800/600",
+  "slide2_alt": "Упаковка вещей",
+  "slide3_img": "https://picsum.photos/seed/moving3/800/600",
+  "slide3_alt": "Таможенное оформление",
+  "slide4_img": "https://picsum.photos/seed/moving4/800/600",
+  "slide4_alt": "Международные переезды"
+}

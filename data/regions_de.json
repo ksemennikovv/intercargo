@@ -1,0 +1,58 @@
+{
+  "region": "de",
+  "lang": "de",
+
+  "company_name": "Intrelo",
+
+  "nav_prices_url":    "/prices",
+  "nav_prices_text":   "Preise",
+  "nav_services_url":  "/services",
+  "nav_services_text": "Leistungen",
+  "nav_blog_url":      "/blog",
+  "nav_blog_text":     "Blog",
+  "nav_about_url":     "/about",
+  "nav_about_text":    "Über uns",
+  "nav_contacts_url":  "/contacts",
+  "nav_contacts_text": "Kontakt",
+
+  "telegram_url":       "https://t.me/intrelo",
+  "whatsapp_header_url":"https://wa.me/",
+  "whatsapp_url":       "https://wa.me/74954804848",
+  "max_url":            "https://max.ru/",
+
+  "phone_raw":     "+74954804848",
+  "phone_display": "+7(495) 480-48-48",
+  "email":         "order@perevozki-veshey.ru",
+
+  "stat_rating":       "5.0",
+  "stat_rating_label": "Bewertung auf Google Maps",
+  "stat_years":        "20",
+  "stat_years_label":  "Jahre in internationalen Umzügen<br>und Zollabwicklung",
+  "stat_iam_label":    "Intrelo — Mitglied des Internationalen<br>Umzugsverbandes (IAM)",
+  "stat_moves_count":  "1587",
+  "stat_moves_label":  "erfolgreiche Umzüge<br>durchgeführt im Jahr 2025",
+
+  "cta_text": "Volumen und Kosten berechnen",
+
+  "aria_telegram":       "In Telegram schreiben",
+  "aria_whatsapp":       "In WhatsApp schreiben",
+  "aria_max":            "In Max schreiben",
+  "aria_burger":         "Menü öffnen",
+  "aria_slide1":         "Folie 1",
+  "aria_slide2":         "Folie 2",
+  "aria_slide3":         "Folie 3",
+  "aria_slide4":         "Folie 4",
+  "aria_slide_prev":     "Vorherige Folie",
+  "aria_slide_next":     "Nächste Folie",
+  "widget_call_text":    "Anrufen",
+  "aria_contact_toggle": "Kontakt aufnehmen",
+
+  "slide1_img": "https://picsum.photos/seed/moving1/800/600",
+  "slide1_alt": "Gütertransport",
+  "slide2_img": "https://picsum.photos/seed/moving2/800/600",
+  "slide2_alt": "Verpackung der Waren",
+  "slide3_img": "https://picsum.photos/seed/moving3/800/600",
+  "slide3_alt": "Zollabfertigung",
+  "slide4_img": "https://picsum.photos/seed/moving4/800/600",
+  "slide4_alt": "Internationale Umzüge"
+}

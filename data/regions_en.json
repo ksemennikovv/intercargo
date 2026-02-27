@@ -1,0 +1,58 @@
+{
+  "region": "en",
+  "lang": "en",
+
+  "company_name": "Intrelo",
+
+  "nav_prices_url":    "/prices",
+  "nav_prices_text":   "Prices",
+  "nav_services_url":  "/services",
+  "nav_services_text": "Services",
+  "nav_blog_url":      "/blog",
+  "nav_blog_text":     "Blog",
+  "nav_about_url":     "/about",
+  "nav_about_text":    "About Us",
+  "nav_contacts_url":  "/contacts",
+  "nav_contacts_text": "Contacts",
+
+  "telegram_url":       "https://t.me/intrelo",
+  "whatsapp_header_url":"https://wa.me/",
+  "whatsapp_url":       "https://wa.me/74954804848",
+  "max_url":            "https://max.ru/",
+
+  "phone_raw":     "+74954804848",
+  "phone_display": "+7(495) 480-48-48",
+  "email":         "order@perevozki-veshey.ru",
+
+  "stat_rating":       "5.0",
+  "stat_rating_label": "Rating on Google Maps",
+  "stat_years":        "20",
+  "stat_years_label":  "years in international relocations<br>and customs clearance",
+  "stat_iam_label":    "Intrelo — member of the International<br>Association of Movers (IAM)",
+  "stat_moves_count":  "1587",
+  "stat_moves_label":  "successful relocations<br>completed in 2025",
+
+  "cta_text": "Calculate volume and cost",
+
+  "aria_telegram":       "Write in Telegram",
+  "aria_whatsapp":       "Write in WhatsApp",
+  "aria_max":            "Write in Max",
+  "aria_burger":         "Open menu",
+  "aria_slide1":         "Slide 1",
+  "aria_slide2":         "Slide 2",
+  "aria_slide3":         "Slide 3",
+  "aria_slide4":         "Slide 4",
+  "aria_slide_prev":     "Previous slide",
+  "aria_slide_next":     "Next slide",
+  "widget_call_text":    "Call us",
+  "aria_contact_toggle": "Contact us",
+
+  "slide1_img": "https://picsum.photos/seed/moving1/800/600",
+  "slide1_alt": "Goods transportation",
+  "slide2_img": "https://picsum.photos/seed/moving2/800/600",
+  "slide2_alt": "Packing of belongings",
+  "slide3_img": "https://picsum.photos/seed/moving3/800/600",
+  "slide3_alt": "Customs clearance",
+  "slide4_img": "https://picsum.photos/seed/moving4/800/600",
+  "slide4_alt": "International relocations"
+}
