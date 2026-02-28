@@ -1,12 +1,12 @@
 """
-SSG builder: template2.html + regions2.json + routs2.json -> <region>-<url>-<type>.html
+SSG builder: template.html + regions2.json + routs2.json -> <region>/<url>/<type>/index.html
 
 Приоритет: routs2.json перекрывает regions2.json при совпадении ключей.
-Имя выходного файла: <region>-<url>-<type>.html
+Путь выходного файла: <region>/<url>/<type>/index.html
 
 Usage:
-    python generator/build2.py
-    python generator/build2.py template2.html regions2.json routs2.json
+    python generator/build.py
+    python generator/build.py template.html regions2.json routs2.json
 """
 
 import json
@@ -33,9 +33,9 @@ def render(template: str, params: dict) -> tuple[str, list[str]]:
 
 def main() -> None:
     args = sys.argv[1:]
-    template_path = Path(args[0]) if len(args) > 0 else ROOT / "generator" / "template2.html"
-    regions_path  = Path(args[1]) if len(args) > 1 else ROOT / "data" / "regions2.json"
-    routs_path    = Path(args[2]) if len(args) > 2 else ROOT / "data" / "routs2.json"
+    template_path = Path(args[0]) if len(args) > 0 else ROOT / "generator" / "template.html"
+    regions_path  = Path(args[1]) if len(args) > 1 else ROOT / "data" / "regions_ru.json"
+    routs_path    = Path(args[2]) if len(args) > 2 else ROOT / "data" / "routs_ru.json"
 
     for path in (template_path, regions_path, routs_path):
         if not path.exists():
@@ -53,14 +53,14 @@ def main() -> None:
     region = route["region"]
     url    = route["url"]
     rtype  = route["type"]
-    output_name = f"{region}-{url}-{rtype}.html"
-    output_path = ROOT / output_name
+    output_path = ROOT / region / url / rtype / "index.html"
+    output_path.parent.mkdir(parents=True, exist_ok=True)
 
     html, missing = render(template, params)
 
     output_path.write_text(html, encoding="utf-8")
 
-    print(f"[OK]  {regions_path.name} + {routs_path.name} -> {output_name}")
+    print(f"[OK]  {regions_path.name} + {routs_path.name} -> {region}/{url}/{rtype}/index.html")
     if missing:
         print(f"[WARN] Unresolved: {', '.join(sorted(set(missing)))}")
 
