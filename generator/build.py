@@ -53,14 +53,14 @@ def main() -> None:
     region = route["region"]
     url    = route["url"]
     rtype  = route["type"]
-    output_path = ROOT / region / url / rtype / "index.html"
+    output_path = ROOT / region / rtype / url / "index.html"
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
     html, missing = render(template, params)
 
     output_path.write_text(html, encoding="utf-8")
 
-    print(f"[OK]  {regions_path.name} + {routs_path.name} -> {region}/{url}/{rtype}/index.html")
+    print(f"[OK]  {regions_path.name} + {routs_path.name} -> {region}/{rtype}/{url}/index.html")
     if missing:
         print(f"[WARN] Unresolved: {', '.join(sorted(set(missing)))}")
 
