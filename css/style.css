@@ -274,6 +274,9 @@ a.logo-link {
   }
 }
 
+@media (max-width: 1024px) { .nav-actions { display: none; } }
+@media (max-width: 768px)  { .nav-links   { display: none; } }
+
 /* ============================================================
    .header__social  (иконки мессенджеров в шапке)
    ============================================================ */
