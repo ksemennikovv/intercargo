@@ -38,6 +38,7 @@
 body {
   font-family: Inter, system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
 /* ============================================================
@@ -262,7 +263,13 @@ a.logo-link {
 }
 @media (max-width: 840px) { .nav-contacts__email, .nav-contacts { display: none; } }
 @media (max-width: 768px) { .nav-contacts__phone { display: none; } }
-@media (max-width: 400px) { .nav-contacts { display: none; } }
+
+/* При 320px: только лого + nav-contacts + бургер */
+@media (max-width: 320px) {
+  .nav-contacts                { display: flex; }
+  .nav-contacts__phone,
+  .nav-contacts__email         { display: block; }
+}
 
 /* ============================================================
    .header__social  (иконки мессенджеров в шапке)
@@ -299,6 +306,8 @@ a.logo-link {
   justify-content: center;
   gap: 2px;
   line-height: 1.2;
+  min-width: 0;
+  overflow: hidden;
 }
 
 .nav-contacts__phone,
