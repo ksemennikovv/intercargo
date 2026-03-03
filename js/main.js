@@ -40,11 +40,26 @@ window.addEventListener('scroll', () => {
 });
 
 // 2. Бургер-меню
-const burger = document.querySelector('.burger-toggle');
+const burger   = document.querySelector('.burger-toggle');
+const burgerMenu = document.getElementById('burger-menu');
 
 burger.addEventListener('click', () => {
   burger.classList.toggle('open');
-  // Здесь открывать/закрывать мобильное меню
+  burgerMenu.classList.toggle('open');
+});
+
+burgerMenu.querySelectorAll('.nav-link').forEach(link => {
+  link.addEventListener('click', () => {
+    burger.classList.remove('open');
+    burgerMenu.classList.remove('open');
+  });
+});
+
+document.addEventListener('click', e => {
+  if (!burger.contains(e.target) && !burgerMenu.contains(e.target)) {
+    burger.classList.remove('open');
+    burgerMenu.classList.remove('open');
+  }
 });
 
 // 3. Галерея — автосмена слайдов

@@ -262,6 +262,7 @@ a.logo-link {
 }
 @media (max-width: 840px) { .nav-contacts__email, .nav-contacts { display: none; } }
 @media (max-width: 768px) { .nav-contacts__phone { display: none; } }
+@media (max-width: 400px) { .nav-contacts { display: none; } }
 
 /* ============================================================
    .header__social  (иконки мессенджеров в шапке)
@@ -305,6 +306,9 @@ a.logo-link {
   display: block;
   text-decoration: none;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
   color: var(--text-main);
   font-family: Inter, system-ui, sans-serif;
 }
@@ -374,6 +378,45 @@ a.logo-link {
     width: 24px;
     height: 24px;
   }
+}
+
+/* ============================================================
+   .burger-menu  (выпадающее меню бургера)
+   ============================================================ */
+.burger-menu {
+  display: none;
+  background: #ffffff;
+  border-top: 1px solid var(--gray-40);
+  border-bottom: 2px solid var(--gray-40);
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.3s var(--ease-material);
+}
+
+.burger-menu.open {
+  display: block;
+  max-height: 400px;
+}
+
+.burger-menu__links {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 0 16px;
+}
+
+.burger-menu__links .nav-link {
+  height: auto;
+  padding: 12px 0;
+  font-size: 15px;
+  border-bottom: 1px solid var(--gray-40);
+}
+
+.burger-menu__links .nav-link:last-child {
+  border-bottom: none;
+}
+
+@media (min-width: 961px) {
+  .burger-menu { display: none !important; }
 }
 
 /* ============================================================
