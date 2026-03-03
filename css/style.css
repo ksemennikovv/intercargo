@@ -264,18 +264,6 @@ a.logo-link {
 @media (max-width: 840px) { .nav-contacts__email, .nav-contacts { display: none; } }
 @media (max-width: 768px) { .nav-contacts__phone { display: none; } }
 
-/* ≤414px (iPhone SE / 6 / 12 / 14 Pro): лого + nav-contacts + бургер */
-@media (max-width: 414px) {
-  .nav-links                        { display: none; }
-  .header__social                   { display: none; }
-
-  .nav-actions                      { gap: 8px; min-width: 0; overflow: hidden; }
-
-  .nav-contacts                     { display: flex; min-width: 0; overflow: hidden; }
-  .nav-contacts__phone              { display: block; font-size: 12px; }
-  .nav-contacts__email              { display: block; font-size: 10px; }
-}
-
 /* ============================================================
    .header__social  (иконки мессенджеров в шапке)
    ============================================================ */
@@ -301,6 +289,18 @@ a.logo-link {
 .header__social--telegram:hover { background: rgb(39, 167, 231); }
 .header__social--whatsapp:hover { background: #25D366; }
 .header__social--max:hover      { background: #7B2FBE; }
+
+/* ≤414px (iPhone SE / 6 / 12 / 14 Pro): лого + nav-contacts + бургер */
+@media (max-width: 414px) {
+  .nav-links                        { display: none; }
+  .header__social                   { display: none; }
+
+  .nav-actions                      { gap: 8px; min-width: 0; overflow: hidden; }
+
+  .nav-contacts                     { display: flex; min-width: 0; overflow: hidden; }
+  .nav-contacts__phone              { display: block; font-size: 12px; }
+  .nav-contacts__email              { display: block; font-size: 10px; }
+}
 
 /* ============================================================
    .nav-contacts  (телефон + email справа от иконок)
