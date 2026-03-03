@@ -110,46 +110,25 @@ header.header-hidden {
 }
 
 /* ============================================================
-   .logo-link / .logo-desktop / .logo-mobile
+   .logo-link / .logo
    ============================================================ */
 a.logo-link {
   display: block;
   cursor: pointer;
 }
 
-.logo-desktop {
+.logo {
   height: 32px;
-  display: flex;
-}
-
-.logo-desktop img {
-  height: 100%;
   width: auto;
-}
-
-.logo-img-tablet {
-  display: none;
-}
-
-.logo-mobile {
-  height: 32px;
-  display: none;
-}
-
-.logo-mobile img {
-  height: 100%;
-  width: auto;
+  display: block;
 }
 
 @media (max-width: 768px) {
-  .logo-desktop { height: 28px; }
-  .logo-img-desktop { display: none; }
-  .logo-img-tablet  { display: block; }
+  .logo { height: 28px; }
 }
 
 @media (max-width: 640px) {
-  .logo-desktop { display: none; }
-  .logo-mobile  { display: flex; }
+  .logo { height: 24px; }
 }
 
 /* ============================================================
@@ -173,7 +152,7 @@ a.logo-link {
   font-size: 14px;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 960px) {
   .nav-links {
     display: none;
   }
@@ -274,8 +253,15 @@ a.logo-link {
   }
 }
 
-@media (max-width: 1024px) { .nav-actions { display: none; } }
-@media (max-width: 768px)  { .nav-links   { display: none; } }
+/* Каскадное скрытие элементов шапки при уменьшении ширины:
+   1→все socials  2→nav-links  3→email  4→phone */
+@media (max-width: 1280px) {
+  .header__social--telegram,
+  .header__social--whatsapp,
+  .header__social--max { display: none; }
+}
+@media (max-width: 840px) { .nav-contacts__email, .nav-contacts { display: none; } }
+@media (max-width: 768px) { .nav-contacts__phone { display: none; } }
 
 /* ============================================================
    .header__social  (иконки мессенджеров в шапке)
@@ -337,11 +323,6 @@ a.logo-link {
 .nav-contacts__phone:hover { color: var(--gray-1000); }
 .nav-contacts__email:hover { color: var(--gray-1000); }
 
-@media (max-width: 1024px) {
-  .nav-contacts {
-    display: none;
-  }
-}
 
 /* ============================================================
    .burger-toggle  (мобильное меню — 3 полоски)
@@ -515,7 +496,7 @@ a.logo-link {
 }
 
 .hero__title {
-  font-size: 36px;
+  font-size: 24px;
   font-weight: 700;
   line-height: 1.2;
   color: var(--text-main);
@@ -707,15 +688,16 @@ a.logo-link {
    Статистика 2×2
    ============================================================ */
 .hero__stats--desktop {
-  display: none;
+  display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 24px 32px;
   margin-bottom: 40px;
 }
 
-@media (min-width: 1024px) {
+@media (max-width: 768px) {
   .hero__stats--desktop {
-    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 }
 
@@ -739,7 +721,7 @@ a.logo-link {
 }
 
 .hero__stat-info span {
-  font-size: 13px;
+  font-size: 14px;
   color: #505d6f;
   font-weight: 500;
   line-height: 1.4;
@@ -772,11 +754,6 @@ a.logo-link {
 /* ============================================================
    Адаптив hero
    ============================================================ */
-@media (max-width: 1024px) {
-  .hero__title {
-    font-size: 30px;
-  }
-}
 
 @media (max-width: 768px) {
   .hero {
@@ -788,13 +765,6 @@ a.logo-link {
     gap: 32px;
   }
 
-  .hero__title {
-    font-size: 26px;
-  }
-
-  .hero__subtitle {
-    font-size: 15px;
-  }
 }
 
 @media (max-width: 640px) {
