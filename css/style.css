@@ -264,11 +264,16 @@ a.logo-link {
 @media (max-width: 840px) { .nav-contacts__email, .nav-contacts { display: none; } }
 @media (max-width: 768px) { .nav-contacts__phone { display: none; } }
 
-/* При 320px: только лого + nav-contacts + бургер */
-@media (max-width: 320px) {
-  .nav-contacts                { display: flex; }
-  .nav-contacts__phone,
-  .nav-contacts__email         { display: block; }
+/* ≤414px (iPhone SE / 6 / 12 / 14 Pro): лого + nav-contacts + бургер */
+@media (max-width: 414px) {
+  .nav-links                        { display: none; }
+  .header__social                   { display: none; }
+
+  .nav-actions                      { gap: 8px; min-width: 0; overflow: hidden; }
+
+  .nav-contacts                     { display: flex; min-width: 0; overflow: hidden; }
+  .nav-contacts__phone              { display: block; font-size: 12px; }
+  .nav-contacts__email              { display: block; font-size: 10px; }
 }
 
 /* ============================================================
