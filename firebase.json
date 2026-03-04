@@ -2,6 +2,18 @@
   "hosting": {
     "public": ".",
     "cleanUrls": true,
+    "redirects": [
+      {
+        "source": "/index.html",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/**/index.html",
+        "destination": "/**/",
+        "type": 301
+      }
+    ],
     "ignore": [
       "firebase.json",
       "**/.*",

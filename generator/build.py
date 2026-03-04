@@ -56,6 +56,8 @@ def main() -> None:
     output_path = ROOT / region / rtype / url / "index.html"
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
+    params["canonical_path"] = f"/{region}/{rtype}/{url}/"
+
     html, missing = render(template, params)
 
     output_path.write_text(html, encoding="utf-8")
