@@ -7,6 +7,7 @@ SSG builder: template.html + regions2.json + routs2.json -> <region>/<url>/<type
 Usage:
     python generator/build.py
     python generator/build.py template.html regions2.json routs2.json
+    python generator/build.py --sitemap
 """
 
 import json
@@ -15,6 +16,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).parent.parent
+BASE_URL = "https://inter-removals.com"
 
 
 def render(template: str, params: dict) -> tuple[str, list[str]]:
@@ -31,8 +33,35 @@ def render(template: str, params: dict) -> tuple[str, list[str]]:
     return rendered, missing
 
 
+def generate_sitemap() -> None:
+    routs_files = sorted((ROOT / "data").glob("routs_*.json"))
+    urls = []
+    for routs_path in routs_files:
+        routs = json.loads(routs_path.read_text(encoding="utf-8"))
+        for route in routs["routs"]:
+            region = route["region"]
+            url    = route["url"]
+            rtype  = route["type"]
+            urls.append(f"{BASE_URL}/{region}/{rtype}/{url}/")
+
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for loc in urls:
+        lines.append(f"  <url><loc>{loc}</loc></url>")
+    lines.append("</urlset>")
+
+    sitemap_path = ROOT / "sitemap.xml"
+    sitemap_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"[OK]  sitemap.xml -> {len(urls)} URLs")
+
+
 def main() -> None:
     args = sys.argv[1:]
+
+    if args and args[0] == "--sitemap":
+        generate_sitemap()
+        return
+
     template_path = Path(args[0]) if len(args) > 0 else ROOT / "generator" / "template.html"
     regions_path  = Path(args[1]) if len(args) > 1 else ROOT / "data" / "regions_ru.json"
     routs_path    = Path(args[2]) if len(args) > 2 else ROOT / "data" / "routs_ru.json"

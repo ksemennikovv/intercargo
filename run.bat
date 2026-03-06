@@ -7,3 +7,5 @@ py -3 generator/build.py generator/template.html data/regions_en.json data/routs
 
 copy /Y "ru\mezhdunarodnyj-pereezd\germanija-rossija\index.html" "index.html"
 
+py -3 generator/build.py --sitemap
+
