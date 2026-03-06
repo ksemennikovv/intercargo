@@ -5,7 +5,7 @@
   "targets": {
     "interlo": {
       "hosting": {
-        "main":   ["interlo-main"],
+        "main":   ["interlo"],
         "legacy": ["interlo"]
       }
     }
