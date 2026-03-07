@@ -1,34 +1,14 @@
 {
-  "hosting": [
-    {
-      "target": "main",
-      "public": ".",
-      "cleanUrls": true,
-      "trailingSlash": true,
-      "redirects": [
-        { "source": "/index.html",      "destination": "/",      "type": 301 },
-        { "source": "/**/index.html",   "destination": "/**/",   "type": 301 }
-      ],
-      "ignore": [
-        "firebase.json",
-        "**/.*",
-        "generator/**",
-        "data/**",
-        "output/**",
-        "run.bat",
-        "redirect/**"
-      ]
-    },
-    {
-      "target": "legacy",
-      "public": "redirect",
-      "redirects": [
-        {
-          "source": "/:path*",
-          "destination": "https://inter-removals.com/:path*",
-          "type": 301
-        }
-      ]
-    }
-  ]
+  "hosting": {
+    "public": ".",
+    "cleanUrls": true,
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "generator/**",
+      "data/**",
+      "output/**",
+      "run.bat"
+    ]
+  }
 }

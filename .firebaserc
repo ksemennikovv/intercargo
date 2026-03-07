@@ -1,13 +1,5 @@
 {
   "projects": {
     "default": "interlo"
-  },
-  "targets": {
-    "interlo": {
-      "hosting": {
-        "main":   ["interlo"],
-        "legacy": ["interlo"]
-      }
-    }
   }
 }
