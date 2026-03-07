@@ -47,12 +47,12 @@
   "widget_call_text":    "Anrufen",
   "aria_contact_toggle": "Kontakt aufnehmen",
 
-  "slide1_img": "https://picsum.photos/seed/moving1/800/600",
+  "slide1_img": "/img/remov1.png",
   "slide1_alt": "Gütertransport",
-  "slide2_img": "https://picsum.photos/seed/moving2/800/600",
+  "slide2_img": "/img/remov2.png",
   "slide2_alt": "Verpackung der Waren",
-  "slide3_img": "https://picsum.photos/seed/moving3/800/600",
+  "slide3_img": "/img/remov3.png",
   "slide3_alt": "Zollabfertigung",
-  "slide4_img": "https://picsum.photos/seed/moving4/800/600",
+  "slide4_img": "/img/remov4.png",
   "slide4_alt": "Internationale Umzüge"
 }

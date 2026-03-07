@@ -47,12 +47,12 @@
   "widget_call_text":    "Call us",
   "aria_contact_toggle": "Contact us",
 
-  "slide1_img": "https://picsum.photos/seed/moving1/800/600",
+  "slide1_img": "/img/remov1.png",
   "slide1_alt": "Goods transportation",
-  "slide2_img": "https://picsum.photos/seed/moving2/800/600",
+  "slide2_img": "/img/remov2.png",
   "slide2_alt": "Packing of belongings",
-  "slide3_img": "https://picsum.photos/seed/moving3/800/600",
+  "slide3_img": "/img/remov3.png",
   "slide3_alt": "Customs clearance",
-  "slide4_img": "https://picsum.photos/seed/moving4/800/600",
+  "slide4_img": "/img/remov4.png",
   "slide4_alt": "International relocations"
 }
