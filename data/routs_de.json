@@ -8,7 +8,14 @@
       "page_title": "Umzug von Deutschland nach Russland | Interva",
       "meta_description": "Wir organisieren den Transport Ihres Umzugsguts von Deutschland nach Russland. Wir bieten Ihnen die komplette Zollabwicklung, Verpackung, Versicherung und Lieferung bis an Ihre Haustür.",
       "hero_h1": "Umzug von Deutschland nach Russland",
-      "hero_subtitle": "Wir waren der offizielle Umzugspartner der Königin von England. Wir bieten Ihnen einen Komplettservice von Tür zu Tür. Verpackung, Zollabwicklung und Lieferung gehören zu unserem Leistungsspektrum. Wir verfügen über 20 Jahre Erfahrung im Bereich internationaler Umzüge."
+      "hero_subtitle": "Wir waren der offizielle Umzugspartner der Königin von England. Wir bieten Ihnen einen Komplettservice von Tür zu Tür. Verpackung, Zollabwicklung und Lieferung gehören zu unserem Leistungsspektrum. Wir verfügen über 20 Jahre Erfahrung im Bereich internationaler Umzüge.",
+
+      "hreflang": [
+        { "lang": "ru",        "region": "ru", "type": "mezhdunarodnyj-pereezd", "url": "germanija-rossija" },
+        { "lang": "en",        "region": "en", "type": "International-removals", "url": "germany-russia" },
+        { "lang": "de",        "region": "de", "type": "Internationaler-umzug",  "url": "deutschland-russland" },
+        { "lang": "x-default", "region": "en", "type": "International-removals", "url": "germany-russia" }
+      ]
     }
   ]
 }

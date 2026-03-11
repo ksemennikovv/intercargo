@@ -55,6 +55,14 @@ def generate_sitemap() -> None:
     print(f"[OK]  sitemap.xml -> {len(urls)} URLs")
 
 
+def build_hreflang_tags(alts: list) -> str:
+    lines = []
+    for alt in alts:
+        path = f"/{alt['region']}/{alt['type']}/{alt['url']}/"
+        lines.append(f'  <link rel="alternate" hreflang="{alt["lang"]}" href="{BASE_URL}{path}">')
+    return "\n".join(lines)
+
+
 def main() -> None:
     args = sys.argv[1:]
 
@@ -86,6 +94,7 @@ def main() -> None:
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
     params["canonical_path"] = f"/{region}/{rtype}/{url}/"
+    params["hreflang_tags"] = build_hreflang_tags(route["hreflang"]) if "hreflang" in route else ""
 
     html, missing = render(template, params)
 
