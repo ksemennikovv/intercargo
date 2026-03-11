@@ -52,7 +52,7 @@
   --text-title-sm: 20px;
   --text-title-md: 24px;
   --text-title-lg: 28px;
-  --text-hero:     clamp(22px, 3vw, 32px);
+  --text-hero:     clamp(22px, 4vw, 50px);
 }
 
 /* ============================================================
@@ -151,7 +151,7 @@ a.logo-link { display: block; cursor: pointer; }
 .logo { height: 24px; width: auto; display: block; }
 
 @media (min-width: 600px)  { .logo { height: 28px; } }
-@media (min-width: 1024px) { .logo { height: 32px; } }
+@media (min-width: 1024px) { .logo { height: 40px; } }
 
 /* ── Nav left ────────────────────────────────────────────── */
 .nav-left {
@@ -171,8 +171,8 @@ a.logo-link { display: block; cursor: pointer; }
     display: flex;
     align-items: center;
     height: 100%;
-    gap: 32px;
-    font-size: var(--text-body-md);
+    gap: 4px;
+    font-size: 15px;
   }
 }
 
@@ -189,10 +189,14 @@ a.logo-link { display: block; cursor: pointer; }
   background: none;
   border: none;
   cursor: pointer;
-  padding: 0;
+  padding: 0 8px;
   line-height: 20px;
   white-space: nowrap;
   gap: 6px;
+}
+
+@media (min-width: 1024px) {
+  .nav-link { padding: 8px 16px; font-size: 15px; }
 }
 
 .nav-link::after {
@@ -307,8 +311,8 @@ a.logo-link { display: block; cursor: pointer; }
 }
 
 @media (min-width: 1024px) {
-  .nav-contacts__phone { font-size: var(--text-body-md); }
-  .nav-contacts__email { font-size: 12px; }
+  .nav-contacts__phone { font-size: 15px; }
+  .nav-contacts__email { display: block; font-size: 14px; }
 }
 
 .nav-contacts__phone:hover { color: var(--gray-1000); }
@@ -488,6 +492,9 @@ a.logo-link { display: block; cursor: pointer; }
   margin: 0;
 }
 
+@media (min-width: 1024px) { .hero__subtitle { font-size: 18px; } }
+@media (min-width: 1440px) { .hero__subtitle { font-size: 20px; } }
+
 /* ── Hero CTA — mobile: full width, tablet+: auto ────────── */
 .hero__cta {
   position: relative;
@@ -560,7 +567,8 @@ a.logo-link { display: block; cursor: pointer; }
   flex-shrink: 0;
 }
 
-@media (min-width: 1024px) { .hero__stat-number { font-size: 36px; } }
+@media (min-width: 1024px) { .hero__stat-number { font-size: 40px; } }
+@media (min-width: 1440px) { .hero__stat-number { font-size: 48px; } }
 
 .hero__stat-info { display: flex; flex-direction: column; }
 
