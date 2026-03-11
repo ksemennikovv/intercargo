@@ -9,6 +9,7 @@
       "data/**",
       "output/**",
       "run.bat"
-    ]
+    ],
+    "errorPage": "/404.html"
   }
 }

@@ -21,7 +21,7 @@
   /* Animation */
   --duration-fast:   0.2s;
   --duration-normal: 0.3s;
-  --ease-material:   cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-material:   cubic-bezier(0.4, 0, 0  .2, 1);
   --radius-full:     9999px;
 
   /* Breakpoints (для документации, в CSS используются напрямую) */
