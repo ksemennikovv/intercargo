@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://inter-removals.com/sitemap.xml
